@@ -13,10 +13,10 @@ DriveX automates the core operations of a car rental business including fleet ma
 - Late return fine calculation (Rs. 500/day)
 - Business Reports & Analytics
 
-= Built With
+- Built With
 - C++ (arrays, functions, loops, pointers, modular design)
 
- = Landing Page
+ - Landing Page
 https://sites.google.com/isb.nu.edu.pk/drivexcarrentalservices/home
 
 - Authors
